@@ -6,6 +6,9 @@
 ## A 2. Add scope(s)
 ![](https://i.ibb.co/58bKrPN/2019-02-11-07h53-07.png)
 
+## A 3. Remember the API Identifier
+![](https://i.ibb.co/yFv4vcX/2019-02-11-08h19-21.png)
+
 ## B 1. Create an Auth0 SPA application
 ![](https://i.ibb.co/Z1dx28R/2019-02-11-07h42-16.png)
 
