@@ -25,3 +25,9 @@ https://github.com/auth0-samples/auth0-angular-samples/tree/master/01-Login
 ![](https://i.ibb.co/YW7CJMX/2019-02-11-07h59-07.png)
 
 # C# WebAPI
+The code needs to be update following this example link: [aspnet-core-webapi/01-authorization](https://auth0.com/docs/quickstart/backend/aspnet-core-webapi/01-authorization)
+
+## D 1. Add the settings and configuration
+See [readme](https://github.com/StefH/AspNetCore.Security.Auth0)
+
+## D 2. 
