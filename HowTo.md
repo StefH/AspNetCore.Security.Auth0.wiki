@@ -33,4 +33,5 @@ The code needs to be update following this example link: [aspnet-core-webapi/01-
 ## D 1. Add the settings and configuration
 See [readme](https://github.com/StefH/AspNetCore.Security.Auth0)
 
-## D 2. 
+## D 2. Also update your API Controller classes
+See [readme : controllers](https://github.com/StefH/AspNetCore.Security.Auth0#controllers)
