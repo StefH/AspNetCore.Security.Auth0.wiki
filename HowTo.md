@@ -21,7 +21,7 @@ https://github.com/auth0-samples/auth0-angular-samples/tree/master/01-Login
 ## C 2. Authorize the Machine 2 Machine application to use the Auth0 API
 ![](https://i.ibb.co/CJV5KKH/2019-02-11-07h56-36.png)
 
-## C 2. Remember the Domain and Client ID
-![](https://i.ibb.co/3v5CBdb/2019-02-11-07h48-25.png)
+## C 2. Remember the Domain, Client ID and Secret
+![](https://i.ibb.co/YW7CJMX/2019-02-11-07h59-07.png)
 
 # C# WebAPI
